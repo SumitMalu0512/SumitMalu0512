@@ -76,8 +76,8 @@ https://spendly-swart.vercel.app/register
 - Vercel
 - Render
 
-📄 Project Report:
-AI-powered real-time labor-market intelligence platform integrating NLP, Machine Learning, forecasting systems, clustering algorithms, resume intelligence, and interactive visualization dashboards. :contentReference[oaicite:1]{index=1}
+🌐 Live Demo:
+https://skill-radar-ten.vercel.app/
 
 ---
 
@@ -118,7 +118,7 @@ AI-powered real-time labor-market intelligence platform integrating NLP, Machine
 # 📫 Connect With Me
 
 - 📧 Email: sumitmalu160@gmail.com
-- 💼 LinkedIn: Add your LinkedIn link here
+- 💼 LinkedIn: https://www.linkedin.com/in/sumitmalu05/
 
 ---
 
