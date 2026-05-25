@@ -103,18 +103,6 @@ https://skill-radar-ten.vercel.app/
 
 ---
 
-# 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SumitMalu0512&show_icons=true&theme=tokyonight)
-
----
-
-# 🔥 GitHub Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=SumitMalu0512&theme=tokyonight)
-
----
-
 # 📫 Connect With Me
 
 - 📧 Email: sumitmalu160@gmail.com
