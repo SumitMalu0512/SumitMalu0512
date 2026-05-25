@@ -63,7 +63,17 @@ https://spendly-swart.vercel.app/register
 🔹 Interactive analytics dashboards & forecasting graphs  
 
 ### 🔧 Tech Stack
-🔹 Tech Stack: React.js, Flask, Python, PostgreSQL, Supabase, spaCy NLP, Scikit-learn, Facebook Prophet, Recharts, Tailwind CSS, Vercel & Render
+- Flask
+- Python
+- PostgreSQL
+- Supabase
+- spaCy NLP
+- Scikit-learn
+- Prophet
+- Recharts
+- Tailwind CSS
+- Vercel
+- Render
 
 🌐 Live Demo:
 https://skill-radar-ten.vercel.app/
