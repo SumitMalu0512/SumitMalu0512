@@ -63,30 +63,10 @@ https://spendly-swart.vercel.app/register
 🔹 Interactive analytics dashboards & forecasting graphs  
 
 ### 🔧 Tech Stack
-- React.js
-- Flask
-- Python
-- PostgreSQL
-- Supabase
-- spaCy NLP
-- Scikit-learn
-- Prophet
-- Recharts
-- Tailwind CSS
-- Vercel
-- Render
+- React.js - Flask - Python - PostgreSQL - Supabase - spaCy NLP - Scikit-learn - Prophet - Recharts - Tailwind CSS - Vercel - Render
 
 🌐 Live Demo:
 https://skill-radar-ten.vercel.app/
-
----
-
-## 🌍 Real-Time Language Translator
-
-🔹 Speech-based multilingual translator  
-🔹 Text-to-Speech & Speech Recognition integration  
-🔹 Neural-network-based translation workflows  
-🔹 Built using Python & Machine Learning concepts  
 
 ---
 
